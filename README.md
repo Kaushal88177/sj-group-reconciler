@@ -93,20 +93,6 @@ sj-group-reconciler/
    ```
 5. Fixes numeric formatting & saves to Desktop/SJGroup_Output/
 
-## 📝 Resume Description
-
-```
-Project: SJ Group - Automated GST Reconciliation System (Python)
-- Developed desktop application using Python (Tkinter, OpenPyXL, Pandas) automating GSTR-2A vs Tally reconciliation
-- Implemented Optional Column Mapping: users can match on 2-6 columns (Invoice No., Gross, Taxable, IGST, CGST, SGST) via checkbox UI
-- Fixed numeric formatting bug (TEXT→NUMBER) enabling Excel SUM formulas, reduced manual time from 4 hrs to 30 sec (80% saved)
-- Built smart header detection & manual column mapping to handle different Tally exports, eliminating "Required columns" errors
-- Packaged as standalone Windows EXE using PyInstaller (Ordinal 380 fix with --noupx) + Auto EXE build via GitHub Actions
-- Real-world usage: STARAX Mineral Pvt Ltd, 4000+ invoices/month
-
-Tech: Python, Tkinter, OpenPyXL, Pandas, PyInstaller, GitHub Actions
-GitHub: github.com/YOUR_USERNAME/sj-group-reconciler
-```
 
 ## 👨‍💻 Author
 
